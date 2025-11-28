@@ -1,0 +1,60 @@
+body {
+  background-color: #f9f7f1;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+header img {
+  width: 200px;
+  margin-top: 20px;
+}
+
+/* Navigation Menu */
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+/* Centered Images */
+.centered-image {
+  display: block;
+  margin: 20px auto;
+  max-width: 300px;
+  height: auto;
+}
+
+/* Article Layout */
+.weekly-edit {
+  padding: 20px;
+}
+
+.article {
+  max-width: 500px;
+  margin: 30px auto;
+}
+
+/* Footer */
+footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+footer li {
+  display: inline;
+  margin: 0 10px;
+}
+
+i {
+  margin-right: 5px;
+}

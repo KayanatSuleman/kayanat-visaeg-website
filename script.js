@@ -1,0 +1,1 @@
+https://kit.fontawesome.com/964b61596d.js
